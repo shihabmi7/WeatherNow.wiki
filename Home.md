@@ -10,4 +10,4 @@
 - [API Setup](API-Setup)
 - [UI Design](UI-Design-(Jetpack-Compose))
 - [Testing](Testing)
-- [Roadmap](Roadmapa)
+- [Roadmap](Roadmap)
